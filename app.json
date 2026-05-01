@@ -1,0 +1,57 @@
+{
+  "expo": {
+    "name": "Vaygo",
+    "slug": "vaygo",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#EFF1F0"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.vaygo.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#EFF1F0"
+      },
+      "package": "com.vaygo.app",
+      "versionCode": 1,
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_MEDIA_IMAGES",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.INTERNET",
+        "android.permission.RECORD_AUDIO"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-font",
+      "@react-native-community/datetimepicker",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Vaygo memerlukan akses ke galeri foto untuk mengubah foto profil dan mengunggah foto tempat menginap.",
+          "cameraPermission": "Vaygo memerlukan akses ke kamera untuk mengambil foto profil."
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "d14a81cb-bc76-427e-b386-b0ce4887dd38"
+      }
+    }
+  }
+}
